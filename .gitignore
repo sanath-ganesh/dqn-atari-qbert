@@ -1,0 +1,84 @@
+# ===========================
+# Python / PyTorch Projects
+# ===========================
+
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+env/
+.qbertenv/
+.qbert_env/
+.qbertenv/
+qbertenv/
+.venv/
+
+# IDE / editor configs
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Logs and checkpoints
+runs/
+checkpoints/
+*.log
+*.out
+*.err
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp
+.DS_Store
+
+# Training results and plots
+*.png
+*.csv
+
+# Model weights
+*.pt
+*.pth
+*.ckpt
+
+# OS-specific
+Thumbs.db
+Desktop.ini
+
+# AutoROM Atari ROM downloads
+AutoROM.log
+roms/
+*.rom
+
+# Jupyter / notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# PyTorch lightning / hydra
+lightning_logs/
+hydra/
+
+# Build / distribution
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Reports / documents (if generated)
+REPORT.pdf
+REPORT.docx
+
+# Environment files
+*.env
+.envrc
+
+# Miscellaneous
+*.zip
+*.tar
+*.gz
+*.rar
