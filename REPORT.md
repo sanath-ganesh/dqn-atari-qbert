@@ -102,7 +102,7 @@ For example, a DQN might learn to jump onto safe platforms to maximize score, wh
 
 ## Bellman Equation Concepts (5 pts)
 
-The **expected lifetime value** is the expected discounted sum of future rewards from a state-action pair under a policy: \( \, \mathbb{E}\left[ \sum_{t=0}^\infty \gamma^t r_{t+1} \mid s_0=s, a_0=a \right] \, \). In Q-learning we approximate this via bootstrapping: \( Q(s,a) \leftarrow r + \gamma \max_{a'} Q(s',a') \).
+The **expected lifetime value** is the expected discounted sum of future rewards from a state-action pair under a policy: E[ Σ γ^t r_{t+1} | s₀=s, a₀=a ]. In Q-learning we approximate this via bootstrapping: Q(s, a) <- r + gamma * max_a' Q(s', a').
 
 ---
 
@@ -248,8 +248,7 @@ This submission is under **MIT License** (see `LICENSE`).
   This demonstrates that the model successfully learned non-trivial policies that score consistently higher than a random or purely reactive agent.
 
 - **Demo Video:**  
-  [Watch demonstration on YouTube](https://youtu.be/YOUR_VIDEO_LINK_HERE)  
-  _(Replace with your uploaded demo video link — required by the assignment.)_  
+  [Watch demonstration](https://drive.google.com/file/d/1vHZYScuFXjOSH2tcdMexfQQ0zcKQAhU6/view?usp=sharing)   
   The video showcases:
   - The trained DQN agent playing Q*bert in real-time.  
   - Commentary explaining the network architecture, training process, and learned behavior.  

@@ -19,7 +19,7 @@ class ChannelFirstWrapper(gym.ObservationWrapper):
 
 def make_atari_env(env_id: str, seed: int = 1, frameskip: int = 4, grayscale_obs: bool = True, scale_obs: bool = False):
     """Create an Atari env with preprocessing and frame stacking."""
-    env = gym.make(env_id, frameskip=1, full_action_space=False, render_mode="human")
+    env = gym.make(env_id, frameskip=1, full_action_space=False, render_mode=None)
     # Apply canonical preprocessing similar to DQN (frame skipping handled inside AtariPreprocessing).
     env = AtariPreprocessing(
         env,
