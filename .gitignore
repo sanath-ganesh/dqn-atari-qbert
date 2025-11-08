@@ -23,8 +23,6 @@ qbertenv/
 *.sublime-project
 
 # Logs and checkpoints
-runs/
-checkpoints/
 *.log
 *.out
 *.err
@@ -36,15 +34,6 @@ temp/
 *.bak
 *.swp
 .DS_Store
-
-# Training results and plots
-*.png
-*.csv
-
-# Model weights
-*.pt
-*.pth
-*.ckpt
 
 # OS-specific
 Thumbs.db
